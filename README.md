@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Goodbye, and thank you.** Thank you for trusting install.cat with your projects, but with all the AI craziness, almost nobody installs or even reads things manually anymore, so I'm shutting this project down. Please remove `install.cat` references from your READMEs. Thanks again for the trust.
+>
+> — [@insign](https://github.com/insign)
+
 # 🐱 install.cat
 
 **Install any CLI tool with one command.** No package managers, no setup — just curl and go.

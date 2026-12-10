@@ -72,6 +72,29 @@
       padding: 0 1.5rem;
     }
 
+    /* Farewell / shutdown notice */
+    .farewell-banner {
+      background: #fff8c5;
+      border-bottom: 1px solid #d4a72c;
+      color: #513f00;
+      padding: 0.85rem 0;
+      text-align: center;
+      font-size: 0.92rem;
+      line-height: 1.5;
+    }
+
+    .farewell-banner strong {
+      font-weight: 700;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .farewell-banner {
+        background: #3b2e00;
+        border-color: #9e6a03;
+        color: #ffdf5d;
+      }
+    }
+
     /* Header */
     header {
       padding: 1rem 0;
@@ -536,6 +559,12 @@
   </style>
 </head>
 <body>
+  <div class="farewell-banner">
+    <div class="container">
+      <span data-i18n="farewell">👋 <strong>Goodbye, and thank you.</strong> Thank you for trusting install.cat — with all the AI craziness, almost nobody installs or even reads things manually anymore, so I'm shutting this project down. Please remove install.cat references from your READMEs. Thanks again for the trust.</span>
+    </div>
+  </div>
+
   <header>
     <div class="container header-content">
       <a href="/" class="logo">🐱 install.cat</a>
@@ -741,6 +770,7 @@
     const translations = {
       en: {
         star: 'Star',
+        farewell: '👋 Goodbye, and thank you. Thank you for trusting install.cat — with all the AI craziness, almost nobody installs or even reads things manually anymore, so I\'m shutting this project down. Please remove install.cat references from your READMEs. Thanks again for the trust.',
         heroTitle: 'Install any CLI with',
         heroAccent: 'one command',
         tagline: 'Just curl and go. No package managers needed.',
@@ -791,6 +821,7 @@
       },
       pt: {
         star: 'Star',
+        farewell: '👋 Adeus, e obrigado. Obrigado por confiarem no install.cat — com toda essa loucura da IA, quase ninguém mais instala ou lê nada manualmente, então estou encerrando este projeto. Por favor removam as referências ao install.cat dos seus READMEs. Mais uma vez, obrigado pela confiança.',
         heroTitle: 'Instale qualquer CLI com',
         heroAccent: 'um comando',
         tagline: 'Só curl e pronto. Sem gerenciadores de pacotes.',
